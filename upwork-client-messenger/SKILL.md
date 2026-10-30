@@ -62,6 +62,16 @@ One line, low pressure, bundled with a completion message, never standalone: "Al
 
 Drafts never reference other clients by name, other projects' details, or specific rates from other engagements. Each thread is a sealed room.
 
+## Platform rule: everything stays on Upwork until the contract starts (hard)
+
+Before a contract starts (an invitation, an interview, a proposal thread, an offer not yet accepted), a draft carries **no way to reach the freelancer outside Upwork**: no booking link (Calendly, Cal.com), no email, phone, WhatsApp, Telegram, Skype or social handle, no link to a contact form, and no site that shows any of these. The Terms of Service, section 7.2, cover the same ground. They ban any "Means of Direct Contact" in any "pre-hire communication", attached files included, and the definition names "a link to a contact form or form requesting contact information". A booking page asks for a name and email, so it counts. The definition also counts a website that shows an email address. Breaking it "may result in temporary restrictions, loss of talent badges, or permanent loss of account access" (Help Center).
+
+- **A call before the contract happens on Upwork.** Offer it in plain words and let the client pick a time in Messages, where Upwork's own video meetings and Zoom calls are built in ("Schedule a meeting", the calendar and phone icons in the message room). Never paste an outside meeting link.
+- **A portfolio link is fine only if the page carries no contact route.** Check it before sending: no email, no contact form, no chat widget, no booking button.
+- **The exceptions are narrow.** An Enterprise client (the "Enterprise" badge on their job post), or an email shared only to get access to a system needed to scope the work (a repo, a drive folder, an ad account). Even then, the conversation about the job and the money stays on Upwork until the contract starts.
+- **After the contract starts,** sharing contact details is allowed. Keeping the work talk and the files in the Upwork room still protects both sides if there is ever a dispute.
+- **If the client asks to move off Upwork before hiring,** decline in one line and offer an Upwork call instead. Their request does not make it allowed.
+
 ## Sources and provenance
 
 Method extracted from a Top Rated Plus freelancer's real client threads (2025-2026, long and short engagements), with the two-tier scope approach and the delay pattern taken from documented exchanges that resolved well. Published guidance:
@@ -69,6 +79,10 @@ Method extracted from a Top Rated Plus freelancer's real client threads (2025-20
 - How To Avoid Scope Creep: https://www.upwork.com/resources/how-to-avoid-scope-creep
 - What To Do Before a Contract Closes: https://www.upwork.com/resources/what-to-do-before-contract-closes
 - When To Renegotiate: https://www.upwork.com/resources/renegotiate
+- Upwork Terms of Service, section 7.2, "Communicating Through the Site; Not Sharing Contact Details" (read 2026-10-30, the page showed "Effective July 20th 2026"): https://www.upwork.com/legal#useragreement
+- How to keep your contact information safe on Upwork (Help Center, read 2026-10-30): https://support.upwork.com/hc/en-us/articles/360051749534-How-to-keep-your-contact-information-safe-on-Upwork
+- Circumvention, and why it's against the rules (Help Center, read 2026-10-30): https://support.upwork.com/hc/en-us/articles/360052511133-Circumvention-and-why-it-s-against-the-rules
+- Make video and voice calls, and Schedule a meeting (Help Center, read 2026-10-30): https://support.upwork.com/hc/en-us/articles/17943268985491--Make-video-and-voice-calls
 - Third-party: the repeated-game client framework (Squareblack Blueprint); Nick Saraev on review mechanics.
 
 This skill is not affiliated with or endorsed by Upwork.
