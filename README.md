@@ -2,7 +2,7 @@
 
 # upwork-skills
 
-<p align="center"><strong>English</strong> · <a href="README.id.md">Bahasa Indonesia</a></p>
+<p align="center"><strong>English</strong> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.es-ES.md">Español</a></p>
 
 **AI agent skills for Upwork freelancers, extracted from a real Top Rated Plus playbook.**
 
