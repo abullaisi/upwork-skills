@@ -6,6 +6,8 @@
 
 **AI agent skills for Upwork freelancers, extracted from a real Top Rated Plus playbook.**
 
+1.3K installs on [skills.sh](https://skills.sh/abullaisi/upwork-skills) as of December 2026.
+
 *Community project. Not affiliated with or endorsed by Upwork.*
 
 Five skills that turn Claude, Cursor, or any SKILL.md-compatible agent into a working freelance operator: one that qualifies jobs before you spend Connects, drafts proposals that beat the AI flood, answers invitations fast, audits your profile, and handles the hard client conversations.
