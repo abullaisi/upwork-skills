@@ -6,9 +6,11 @@
 
 **Habilidades de agente de IA para freelancers de Upwork, extraídas de un playbook real de un perfil Top Rated Plus.**
 
+1.3K instalaciones en [skills.sh](https://skills.sh/abullaisi/upwork-skills) a diciembre de 2026.
+
 *Proyecto comunitario. No está afiliado ni respaldado por Upwork.*
 
-Cinco habilidades que convierten a Claude, Cursor o cualquier agente compatible con SKILL.md en un operador freelance funcional: uno que califica empleos antes de que gastes Connects, redacta propuestas que vencen la inundación de IA, responde invitaciones rápido, audita tu perfil y maneja las conversaciones difíciles con los clientes.
+Cinco habilidades que convierten a Claude, Cursor, Codex o cualquier agente compatible con SKILL.md en un operador freelance funcional: uno que califica empleos antes de que gastes Connects, redacta propuestas que vencen la inundación de IA, responde invitaciones rápido, audita tu perfil y maneja las conversaciones difíciles con los clientes.
 
 Cada habilidad se construye a partir de dos fuentes: la guía publicada por el propio Upwork (citada dentro de cada habilidad) y el playbook real y documentado de un freelancer Top Rated Plus (top 3%). Cuando el consejo oficial y los resultados en el campo discrepan, las habilidades lo indican y te dicen cuál gana. Sin personificaciones de rol, sin estadísticas inventadas.
 
@@ -32,7 +34,7 @@ Con el [skills CLI](https://skills.sh):
 npx skills add abullaisi/upwork-skills --all
 ```
 
-O manualmente: copia cualquier carpeta de habilidad en el directorio de habilidades de tu agente (`.claude/skills/` para Claude Code) y se cargará en la siguiente sesión.
+O manualmente: copia cualquier carpeta de habilidad en el directorio de habilidades de tu agente (`.claude/skills/` para Claude Code, `.agents/skills/` para Codex) y se cargará en la siguiente sesión.
 
 ## El atajo del perfil
 
