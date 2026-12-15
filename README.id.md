@@ -6,9 +6,11 @@
 
 **Skill AI agent untuk freelancer Upwork, diambil dari playbook asli seorang Top Rated Plus.**
 
+1.3K install di [skills.sh](https://skills.sh/abullaisi/upwork-skills) per Desember 2026.
+
 *Proyek komunitas. Tidak berafiliasi dengan dan tidak didukung oleh Upwork.*
 
-Lima skill yang mengubah Claude, Cursor, atau agent apa pun yang kompatibel dengan SKILL.md menjadi operator freelance yang benar-benar kerja: menyaring job sebelum kamu buang Connects, menulis proposal yang menonjol di tengah banjir AI, membalas undangan interview dengan cepat, mengaudit profilmu, dan menangani percakapan klien yang sulit.
+Lima skill yang mengubah Claude, Cursor, Codex, atau agent apa pun yang kompatibel dengan SKILL.md menjadi operator freelance yang benar-benar kerja: menyaring job sebelum kamu buang Connects, menulis proposal yang menonjol di tengah banjir AI, membalas undangan interview dengan cepat, mengaudit profilmu, dan menangani percakapan klien yang sulit.
 
 Setiap skill dibangun dari dua sumber: panduan resmi yang dipublikasikan Upwork (dikutip di dalam setiap skill) dan playbook nyata seorang freelancer Top Rated Plus (top 3%) yang terdokumentasi. Kalau saran resmi dan hasil di lapangan bertentangan, skill-nya bilang terus terang, dan kasih tahu mana yang menang. Tanpa persona bohongan, tanpa statistik karangan.
 
@@ -32,7 +34,7 @@ Dengan [skills CLI](https://skills.sh):
 npx skills add abullaisi/upwork-skills --all
 ```
 
-Atau manual: salin folder skill mana pun ke direktori skills agent-mu (`.claude/skills/` untuk Claude Code), lalu skill-nya aktif di sesi berikutnya.
+Atau manual: salin folder skill mana pun ke direktori skills agent-mu (`.claude/skills/` untuk Claude Code, `.agents/skills/` untuk Codex), lalu skill-nya aktif di sesi berikutnya.
 
 ## Jalan pintas profil
 
