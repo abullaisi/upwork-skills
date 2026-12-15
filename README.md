@@ -10,7 +10,7 @@
 
 *Community project. Not affiliated with or endorsed by Upwork.*
 
-Five skills that turn Claude, Cursor, or any SKILL.md-compatible agent into a working freelance operator: one that qualifies jobs before you spend Connects, drafts proposals that beat the AI flood, answers invitations fast, audits your profile, and handles the hard client conversations.
+Five skills that turn Claude, Cursor, Codex, or any SKILL.md-compatible agent into a working freelance operator: one that qualifies jobs before you spend Connects, drafts proposals that beat the AI flood, answers invitations fast, audits your profile, and handles the hard client conversations.
 
 Every skill is built from two sources: Upwork's own published guidance (cited inside each skill) and the real, documented playbook of a Top Rated Plus freelancer (top 3%). Where official advice and field results disagree, the skills say so and tell you which one wins. No roleplay personas, no invented stats.
 
@@ -34,7 +34,7 @@ With the [skills CLI](https://skills.sh):
 npx skills add abullaisi/upwork-skills --all
 ```
 
-Or manually: copy any skill folder into your agent's skills directory (`.claude/skills/` for Claude Code) and it loads on the next session.
+Or manually: copy any skill folder into your agent's skills directory (`.claude/skills/` for Claude Code, `.agents/skills/` for Codex) and it loads on the next session.
 
 ## The profile shortcut
 
