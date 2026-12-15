@@ -2,7 +2,7 @@
 
 # upwork-skills
 
-<p align="center"><a href="README.md">English</a> · <strong>Bahasa Indonesia</strong></p>
+<p align="center"><a href="README.md">English</a> · <strong>Bahasa Indonesia</strong> · <a href="README.es-ES.md">Español</a></p>
 
 **Skill AI agent untuk freelancer Upwork, diambil dari playbook asli seorang Top Rated Plus.**
 

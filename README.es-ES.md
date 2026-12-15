@@ -1,10 +1,8 @@
-
-
 <p align="center"><img src="assets/social-preview.png" alt="upwork-skills: 5 free agent skills for Upwork freelancers" width="100%"></p>
 
 # upwork-skills
 
-<p align="center"><strong>Inglés</strong> · <a href="README.id.md">Bahasa Indonesia</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.id.md">Bahasa Indonesia</a> · <strong>Español</strong></p>
 
 **Habilidades de agente de IA para freelancers de Upwork, extraídas de un playbook real de un perfil Top Rated Plus.**
 
